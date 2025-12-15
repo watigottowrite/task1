@@ -1,0 +1,169 @@
+{
+  "events": [
+    {
+      "id": "001",
+      "timestamp": "2025-01-15T14:32:00",
+      "camera": "Камера #3 — Склад",
+      "type": "restricted_area",
+      "label": "Проход в запретную зону",
+      "image": "https://placehold.co/400x300/264653/fff?text=Event+1"
+    },
+    {
+      "id": "002",
+      "timestamp": "2025-01-15T14:28:00",
+      "camera": "Камера #1 — Вход",
+      "type": "abandoned_object",
+      "label": "Оставленный предмет",
+      "image": "https://placehold.co/400x300/2a9d8f/fff?text=Event+2"
+    },
+    {
+      "id": "003",
+      "timestamp": "2025-01-15T13:45:00",
+      "camera": "Камера #7 — Парковка",
+      "type": "smoke",
+      "label": "Задымление",
+      "image": "https://placehold.co/400x300/e9c46a/333?text=Event+3"
+    },
+    {
+      "id": "004",
+      "timestamp": "2025-01-15T12:15:00",
+      "camera": "Камера #2 — Холл",
+      "type": "restricted_area",
+      "label": "Проход в запретную зону",
+      "image": "https://placehold.co/400x300/f4a261/fff?text=Event+4"
+    },
+    {
+      "id": "005",
+      "timestamp": "2025-01-15T11:02:00",
+      "camera": "Камера #5 — Периметр",
+      "type": "abandoned_object",
+      "label": "Оставленный предмет",
+      "image": "https://placehold.co/400x300/e76f51/fff?text=Event+5"
+    },
+    {
+      "id": "006",
+      "timestamp": "2025-01-15T10:30:00",
+      "camera": "Камера #1 — Вход",
+      "type": "smoke",
+      "label": "Задымление",
+      "image": "https://placehold.co/400x300/264653/fff?text=Event+6"
+    },
+    {
+      "id": "007",
+      "timestamp": "2025-01-15T09:45:00",
+      "camera": "Камера #3 — Склад",
+      "type": "abandoned_object",
+      "label": "Оставленный предмет",
+      "image": "https://placehold.co/400x300/2a9d8f/fff?text=Event+7"
+    },
+    {
+      "id": "008",
+      "timestamp": "2025-01-15T09:12:00",
+      "camera": "Камера #7 — Парковка",
+      "type": "restricted_area",
+      "label": "Проход в запретную зону",
+      "image": "https://placehold.co/400x300/e9c46a/333?text=Event+8"
+    },
+    {
+      "id": "009",
+      "timestamp": "2025-01-14T18:20:00",
+      "camera": "Камера #2 — Холл",
+      "type": "smoke",
+      "label": "Задымление",
+      "image": "https://placehold.co/400x300/f4a261/fff?text=Event+9"
+    },
+    {
+      "id": "010",
+      "timestamp": "2025-01-14T17:05:00",
+      "camera": "Камера #5 — Периметр",
+      "type": "restricted_area",
+      "label": "Проход в запретную зону",
+      "image": "https://placehold.co/400x300/e76f51/fff?text=Event+10"
+    },
+    {
+      "id": "011",
+      "timestamp": "2025-01-14T15:30:00",
+      "camera": "Камера #1 — Вход",
+      "type": "restricted_area",
+      "label": "Проход в запретную зону",
+      "image": "https://placehold.co/400x300/264653/fff?text=Event+11"
+    },
+    {
+      "id": "012",
+      "timestamp": "2025-01-14T14:15:00",
+      "camera": "Камера #3 — Склад",
+      "type": "smoke",
+      "label": "Задымление",
+      "image": "https://placehold.co/400x300/2a9d8f/fff?text=Event+12"
+    },
+    {
+      "id": "013",
+      "timestamp": "2025-01-14T12:40:00",
+      "camera": "Камера #7 — Парковка",
+      "type": "abandoned_object",
+      "label": "Оставленный предмет",
+      "image": "https://placehold.co/400x300/e9c46a/333?text=Event+13"
+    },
+    {
+      "id": "014",
+      "timestamp": "2025-01-14T11:20:00",
+      "camera": "Камера #2 — Холл",
+      "type": "abandoned_object",
+      "label": "Оставленный предмет",
+      "image": "https://placehold.co/400x300/f4a261/fff?text=Event+14"
+    },
+    {
+      "id": "015",
+      "timestamp": "2025-01-14T10:00:00",
+      "camera": "Камера #5 — Периметр",
+      "type": "smoke",
+      "label": "Задымление",
+      "image": "https://placehold.co/400x300/e76f51/fff?text=Event+15"
+    },
+    {
+      "id": "016",
+      "timestamp": "2025-01-13T16:45:00",
+      "camera": "Камера #1 — Вход",
+      "type": "abandoned_object",
+      "label": "Оставленный предмет",
+      "image": "https://placehold.co/400x300/264653/fff?text=Event+16"
+    },
+    {
+      "id": "017",
+      "timestamp": "2025-01-13T14:30:00",
+      "camera": "Камера #3 — Склад",
+      "type": "restricted_area",
+      "label": "Проход в запретную зону",
+      "image": "https://placehold.co/400x300/2a9d8f/fff?text=Event+17"
+    },
+    {
+      "id": "018",
+      "timestamp": "2025-01-13T12:10:00",
+      "camera": "Камера #7 — Парковка",
+      "type": "smoke",
+      "label": "Задымление",
+      "image": "https://placehold.co/400x300/e9c46a/333?text=Event+18"
+    },
+    {
+      "id": "019",
+      "timestamp": "2025-01-13T10:25:00",
+      "camera": "Камера #2 — Холл",
+      "type": "restricted_area",
+      "label": "Проход в запретную зону",
+      "image": "https://placehold.co/400x300/f4a261/fff?text=Event+19"
+    },
+    {
+      "id": "020",
+      "timestamp": "2025-01-13T09:00:00",
+      "camera": "Камера #5 — Периметр",
+      "type": "abandoned_object",
+      "label": "Оставленный предмет",
+      "image": "https://placehold.co/400x300/e76f51/fff?text=Event+20"
+    }
+  ],
+  "violationTypes": [
+    { "code": "restricted_area", "label": "Проход в запретную зону" },
+    { "code": "abandoned_object", "label": "Оставленный предмет" },
+    { "code": "smoke", "label": "Задымление" }
+  ]
+}
